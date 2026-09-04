@@ -1,6 +1,6 @@
 # Aura – Multi-Step Onboarding Flow (React + TS + Redux)
 
-Welcome to **Aura**, a high-fidelity, client-side onboarding flow application built as a coding assignment. It features persistent state, dynamic input arrays, advanced custom inputs formatting, and a premium 3D fintech credit card visualizer.
+Welcome to **Aura**, a high-fidelity, client-side onboarding flow application. It features persistent state, dynamic input arrays, advanced custom inputs formatting, and a premium 3D fintech credit card visualizer.
 
 ---
 
